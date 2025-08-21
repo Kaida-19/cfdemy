@@ -1,0 +1,551 @@
+/* Responsive Design */
+
+/* Tablet Styles */
+@media (max-width: 1024px) {
+    .main-content {
+        padding: 1.5rem;
+    }
+    
+    .sidebar {
+        width: 250px;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .action-buttons {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .courses-grid {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    }
+    
+    .students-grid {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+    
+    .profile-stats {
+        gap: 1.5rem;
+    }
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+    #dashboard-screen {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto 1fr;
+        grid-template-areas: 
+            "header"
+            "main";
+    }
+    
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: -280px;
+        height: 100vh;
+        z-index: 1000;
+        transition: var(--transition);
+        box-shadow: var(--shadow-xl);
+    }
+    
+    .sidebar.active {
+        left: 0;
+    }
+    
+    .menu-toggle {
+        display: block;
+    }
+    
+    .main-content {
+        padding: 1rem;
+        width: 100%;
+        margin: 0;
+    }
+    
+    .header-content {
+        padding: 0;
+    }
+    
+    .header-title h2 {
+        font-size: 1.3rem;
+    }
+    
+    .balance-amount {
+        font-size: 2rem;
+    }
+    
+    .action-buttons {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.75rem;
+    }
+    
+    .action-btn {
+        padding: 1rem 0.5rem;
+    }
+    
+    .action-btn span {
+        font-size: 0.8rem;
+    }
+    
+    .analytics-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+    
+    .courses-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+    
+    .community-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+    
+    .monetization-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+    
+    .courses-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .students-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .activity-content {
+        margin-left: 0;
+        margin-top: 1rem;
+    }
+    
+    .activity-images {
+        flex-wrap: wrap;
+    }
+    
+    .profile-stats {
+        gap: 1rem;
+    }
+    
+    .course-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .payment-card {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .notifications-panel {
+        width: 100%;
+        right: -100%;
+    }
+    
+    .modal {
+        padding: 1rem;
+    }
+    
+    .modal-content {
+        max-height: 85vh;
+    }
+    
+    /* Welcome and Auth screens mobile adjustments */
+    .welcome-container,
+    .auth-container {
+        padding: 1rem;
+    }
+    
+    .welcome-card,
+    .auth-card {
+        padding: 1.5rem;
+    }
+    
+    .welcome-image {
+        height: 150px;
+    }
+    
+    .welcome-illustration {
+        font-size: 3rem;
+    }
+    
+    .welcome-content h1 {
+        font-size: 1.5rem;
+    }
+    
+    /* Form adjustments */
+    .form-group {
+        margin-bottom: 1rem;
+    }
+    
+    .upload-area {
+        padding: 2rem 1rem;
+    }
+    
+    .upload-content i {
+        font-size: 2.5rem;
+    }
+    
+    .chart-container {
+        height: 250px;
+        padding: 1rem;
+    }
+}
+
+/* Small Mobile Styles */
+@media (max-width: 480px) {
+    .main-header {
+        padding: 1rem;
+    }
+    
+    .header-title h2 {
+        font-size: 1.1rem;
+    }
+    
+    .user-avatar {
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
+    }
+    
+    .balance-card {
+        padding: 1.5rem;
+    }
+    
+    .balance-amount {
+        font-size: 1.8rem;
+    }
+    
+    .stat-card {
+        padding: 1rem;
+        flex-direction: column;
+        text-align: center;
+        gap: 0.75rem;
+    }
+    
+    .stat-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1.1rem;
+    }
+    
+    .action-buttons {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+    }
+    
+    .action-btn {
+        flex-direction: row;
+        justify-content: flex-start;
+        padding: 1rem;
+        gap: 1rem;
+    }
+    
+    .action-btn i {
+        padding: 0.5rem;
+        font-size: 1.2rem;
+    }
+    
+    .transaction-item {
+        padding: 0.75rem;
+    }
+    
+    .expense-item {
+        padding: 0.75rem;
+    }
+    
+    .method-item {
+        padding: 0.75rem;
+    }
+    
+    .activity-item {
+        padding: 1rem;
+    }
+    
+    .activity-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+    
+    .activity-images {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .activity-image {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .post-composer {
+        padding: 1rem;
+    }
+    
+    .composer-actions {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: stretch;
+    }
+    
+    .profile-stats {
+        flex-direction: column;
+        gap: 0.75rem;
+        text-align: center;
+    }
+    
+    .profile-stats .stat {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.5rem 0;
+        border-bottom: 1px solid var(--border-color);
+    }
+    
+    .profile-stats .stat:last-child {
+        border-bottom: none;
+    }
+    
+    .profile-stats .stat-number {
+        font-size: 1rem;
+    }
+    
+    .course-grid {
+        grid-template-columns: 1fr;
+        max-width: 200px;
+    }
+    
+    .payment-card {
+        padding: 1.5rem;
+        font-size: 0.9rem;
+    }
+    
+    .card-number {
+        font-size: 1.2rem;
+    }
+    
+    .welcome-content h1 {
+        font-size: 1.3rem;
+    }
+    
+    .welcome-content p {
+        font-size: 0.9rem;
+    }
+    
+    .auth-card {
+        padding: 1.25rem;
+    }
+    
+    .app-logo {
+        font-size: 1.3rem;
+    }
+    
+    .app-logo i {
+        font-size: 1.8rem;
+    }
+    
+    .social-btn {
+        width: 45px;
+        height: 45px;
+        font-size: 1.1rem;
+    }
+}
+
+/* Landscape Mobile */
+@media (max-width: 768px) and (orientation: landscape) {
+    .welcome-container,
+    .auth-container {
+        align-items: flex-start;
+        padding-top: 2rem;
+    }
+    
+    .welcome-image {
+        height: 120px;
+    }
+    
+    .welcome-illustration {
+        font-size: 2.5rem;
+    }
+    
+    .balance-amount {
+        font-size: 1.8rem;
+    }
+    
+    .chart-container {
+        height: 200px;
+    }
+}
+
+/* Sidebar Overlay for Mobile */
+@media (max-width: 768px) {
+    .sidebar-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        backdrop-filter: blur(5px);
+        z-index: 999;
+        opacity: 0;
+        visibility: hidden;
+        transition: var(--transition);
+    }
+    
+    .sidebar-overlay.active {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+/* High DPI Screens */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .loading-spinner {
+        border-width: 2px;
+    }
+    
+    .progress-bar {
+        height: 4px;
+    }
+    
+    .notification-badge {
+        min-width: 16px;
+        font-size: 0.65rem;
+    }
+}
+
+/* Accessibility - Reduce Motion */
+@media (prefers-reduced-motion: reduce) {
+    .sidebar,
+    .notifications-panel,
+    .modal-content,
+    .screen {
+        transition: none;
+    }
+    
+    .loading-spinner,
+    .welcome-illustration,
+    .balance-card::before {
+        animation: none;
+    }
+    
+    .action-btn:hover,
+    .course-card:hover,
+    .student-card:hover {
+        transform: none;
+    }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+    :root {
+        --border-color: #FFFFFF;
+        --text-secondary: #E5E5E5;
+        --glass-bg: rgba(255, 255, 255, 0.2);
+        --glass-border: rgba(255, 255, 255, 0.4);
+    }
+    
+    .balance-card,
+    .stat-card,
+    .action-btn,
+    .course-card,
+    .student-card,
+    .activity-item,
+    .expense-item,
+    .method-item {
+        border-width: 2px;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .sidebar,
+    .main-header,
+    .action-buttons,
+    .modal,
+    .notifications-panel,
+    .loading-screen {
+        display: none !important;
+    }
+    
+    .main-content {
+        padding: 0;
+        margin: 0;
+        max-width: none;
+        width: 100%;
+    }
+    
+    .content-section {
+        display: block !important;
+        page-break-inside: avoid;
+    }
+    
+    .balance-card,
+    .stat-card,
+    .course-card {
+        background: white;
+        color: black;
+        border: 1px solid #000;
+    }
+    
+    .chart-container {
+        background: white;
+        border: 1px solid #000;
+    }
+}
+
+/* Focus Management for Mobile */
+@media (max-width: 768px) {
+    .menu-item:focus-visible {
+        outline-offset: -4px;
+    }
+    
+    .form-input:focus,
+    .form-select:focus,
+    .form-textarea:focus {
+        transform: scale(1.02);
+    }
+}
+
+/* Touch Device Optimizations */
+@media (hover: none) and (pointer: coarse) {
+    .action-btn,
+    .course-card,
+    .student-card,
+    .activity-item,
+    .expense-item,
+    .method-item,
+    .notification-item {
+        transition: background-color 0.2s ease;
+    }
+    
+    .action-btn:active {
+        background: linear-gradient(145deg, var(--primary-color), var(--secondary-color));
+        color: white;
+    }
+    
+    .menu-item:active {
+        background: var(--glass-bg);
+    }
+    
+    /* Increase touch targets */
+    .notification-btn,
+    .menu-toggle,
+    .close-btn,
+    .back-btn,
+    .save-btn {
+        min-width: 44px;
+        min-height: 44px;
+    }
+    
+    .social-btn {
+        min-width: 48px;
+        min-height: 48px;
+    }
+}
